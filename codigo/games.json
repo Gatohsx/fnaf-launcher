@@ -1,0 +1,603 @@
+{
+  "games": [
+    {
+      "name": "Five Nights at Freddy's",
+      "app_id": 319510,
+      "free": false,
+      "banner_file": "assets/fnaf1_banner.png"
+    },
+    {
+      "name": "Five Nights at Freddy's 2",
+      "app_id": 332800,
+      "free": false,
+      "banner_file": "assets/fnaf2_banner.png"
+    },
+    {
+      "name": "Five Nights at Freddy's 3",
+      "app_id": 354140,
+      "free": false,
+      "banner_file": "assets/fnaf3_banner.png"
+    },
+    {
+      "name": "Five Nights at Freddy's 4",
+      "app_id": 388090,
+      "free": false,
+      "banner_file": "assets/fnaf4_banner.png"
+    },
+    {
+      "name": "FNaF World",
+      "app_id": 427920,
+      "free": true,
+      "banner_file": "assets/world_banner.png",
+      "store": "https://gamejolt.com/games/fnaf-world/124921"
+    },
+    {
+      "name": "Five Nights at Freddy's: Sister Location",
+      "app_id": 506610,
+      "free": false,
+      "banner_file": "assets/sl_banner.png"
+    },
+    {
+      "name": "Freddy Fazbear's Pizzeria Simulator",
+      "app_id": 738060,
+      "free": true,
+      "banner_file": "assets/ffps_banner.png"
+    },
+    {
+      "name": "Ultimate Custom Night",
+      "app_id": 871720,
+      "free": true
+    },
+    {
+      "name": "Five Nights at Freddy's: Help Wanted",
+      "app_id": 732690,
+      "free": false
+    },
+    {
+      "name": "Five Nights at Freddy's: Security Breach",
+      "app_id": 747660,
+      "free": false
+    },
+    {
+      "name": "Five Nights at Freddy's: Help Wanted 2",
+      "app_id": 2287520,
+      "free": false
+    },
+    {
+      "name": "Five Nights at Freddy's: Into the Pit",
+      "app_id": 2638370,
+      "free": false
+    },
+    {
+      "name": "Five Nights at Freddy's: Secret of the Mimic",
+      "app_id": 2215390,
+      "free": false
+    }
+  ],
+  "fangames": [
+    {
+      "name": "FNaF: In Real Time",
+      "app_id": 900832545,
+      "free": true,
+      "store": "https://gamejolt.com/games/realtimefnaf/832545",
+      "info": "El FNaF 1 rehecho, con modo historia y retos extra. Por Taaryn.",
+      "banner_file": "assets/fan_irt.jpg"
+    },
+    {
+      "name": "Five Nights at Candy's",
+      "app_id": 900070253,
+      "free": true,
+      "store": "https://gamejolt.com/games/five-nights-at-candy-s-official/70253",
+      "banner_file": "assets/fan_candy1.jpg"
+    },
+    {
+      "name": "Five Nights at Candy's 2",
+      "app_id": 900110234,
+      "free": true,
+      "store": "https://gamejolt.com/games/five-nights-at-candy-s-2-official/110234",
+      "banner_file": "assets/fan_candy2.jpg"
+    },
+    {
+      "name": "Five Nights at Candy's 3",
+      "app_id": 900130420,
+      "free": true,
+      "store": "https://gamejolt.com/games/five-nights-at-candy-s-3-official/130420",
+      "info": "El tercero de la saga de Candy, por Emil Macko.",
+      "banner_file": "assets/fan_candy3.jpg"
+    },
+    {
+      "name": "Five Nights at Candy's Remastered",
+      "app_id": 900426659,
+      "free": true,
+      "store": "https://gamejolt.com/games/five-nights-at-candy-s-remastered/426659",
+      "info": "La versión rehecha del primero, por Emil Macko.",
+      "banner_file": "assets/fan_candyr.jpg"
+    },
+    {
+      "name": "One Night at Flumpty's",
+      "app_id": 900124881,
+      "free": true,
+      "store": "https://gamejolt.com/games/onaf/124881",
+      "banner_file": "assets/fan_flumpty1.jpg"
+    },
+    {
+      "name": "One Night at Flumpty's 2",
+      "app_id": 900124882,
+      "free": true,
+      "store": "https://gamejolt.com/games/onaf2/124882",
+      "banner_file": "assets/fan_flumpty2.jpg"
+    },
+    {
+      "name": "One Night at Flumpty's 3",
+      "app_id": 900529078,
+      "free": true,
+      "store": "https://gamejolt.com/games/onaf3/529078",
+      "banner_file": "assets/fan_flumpty3.jpg"
+    },
+    {
+      "name": "The Joy of Creation",
+      "app_id": 2948730,
+      "free": false
+    },
+    {
+      "name": "The Glitched Attraction",
+      "app_id": 900528354,
+      "free": true,
+      "store": "https://gamejolt.com/games/the_glitched_attraction/528354",
+      "info": "Terror en 3D recorriendo una atracción. Por PowerLine Studios.",
+      "banner_file": "assets/fan_glitched.jpg"
+    }
+  ],
+  "books": [
+    {
+      "name": "The Silver Eyes",
+      "app_id": 800000001,
+      "free": false,
+      "info": "Trilogía de novelas, 1 · 2015",
+      "store": "https://www.google.com/search?q=Five+Nights+at+Freddy%27s+The+Silver+Eyes+libro",
+      "cover": "https://static.wikia.nocookie.net/freddy-fazbears-pizza/images/e/ed/TSECover2.jpg/revision/latest/scale-to-width-down/700?cb=20241120131933",
+      "graphic": {
+        "name": "The Silver Eyes",
+        "app_id": 800000101,
+        "free": false,
+        "info": "Novela gráfica 1 de 3",
+        "store": "https://www.google.com/search?q=Five+Nights+at+Freddy%27s+The+Silver+Eyes+novela+gr%C3%A1fica",
+        "cover": "https://static.wikia.nocookie.net/freddy-fazbears-pizza/images/7/74/FNaF-Silver-Eyes-Graphic-Novel.jpg/revision/latest/scale-to-width-down/700?cb=20231224021004"
+      }
+    },
+    {
+      "name": "The Twisted Ones",
+      "app_id": 800000002,
+      "free": false,
+      "info": "Trilogía de novelas, 2 · 2017",
+      "store": "https://www.google.com/search?q=Five+Nights+at+Freddy%27s+The+Twisted+Ones+libro",
+      "cover": "https://static.wikia.nocookie.net/freddy-fazbears-pizza/images/8/8c/FNaFTTO.jpg/revision/latest/scale-to-width-down/700?cb=20231224021135",
+      "graphic": {
+        "name": "The Twisted Ones",
+        "app_id": 800000102,
+        "free": false,
+        "info": "Novela gráfica 2 de 3",
+        "store": "https://www.google.com/search?q=Five+Nights+at+Freddy%27s+The+Twisted+Ones+novela+gr%C3%A1fica",
+        "cover": "https://static.wikia.nocookie.net/freddy-fazbears-pizza/images/0/0d/TheTwistedOnes-UpdatedCover.png/revision/latest/scale-to-width-down/700?cb=20231224021300"
+      }
+    },
+    {
+      "name": "The Fourth Closet",
+      "app_id": 800000003,
+      "free": false,
+      "info": "Trilogía de novelas, 3 · 2018",
+      "store": "https://www.google.com/search?q=Five+Nights+at+Freddy%27s+The+Fourth+Closet+libro",
+      "cover": "https://static.wikia.nocookie.net/freddy-fazbears-pizza/images/1/1a/TheFourthClosetcover.jpg/revision/latest/scale-to-width-down/700?cb=20241120131928",
+      "graphic": {
+        "name": "The Fourth Closet",
+        "app_id": 800000103,
+        "free": false,
+        "info": "Novela gráfica 3 de 3",
+        "store": "https://www.google.com/search?q=Five+Nights+at+Freddy%27s+The+Fourth+Closet+novela+gr%C3%A1fica",
+        "cover": "https://static.wikia.nocookie.net/freddy-fazbears-pizza/images/b/b0/The_Fourth_Closet_Graphic_Novel.jpeg/revision/latest/scale-to-width-down/700?cb=20231224020422"
+      }
+    },
+    {
+      "name": "Into the Pit",
+      "app_id": 800000004,
+      "free": false,
+      "info": "Fazbear Frights, libro 1",
+      "store": "https://www.google.com/search?q=Five+Nights+at+Freddy%27s+Into+the+Pit+libro",
+      "cover": "https://static.wikia.nocookie.net/freddy-fazbears-pizza/images/9/9d/FF1_NewCover2026.jpg/revision/latest/scale-to-width-down/700?cb=20260915170548",
+      "classic": "https://static.wikia.nocookie.net/freddy-fazbears-pizza/images/4/43/FF1_AudiobookCover.png/revision/latest/scale-to-width-down/700?cb=20261013000741"
+    },
+    {
+      "name": "Fetch",
+      "app_id": 800000005,
+      "free": false,
+      "info": "Fazbear Frights, libro 2",
+      "store": "https://www.google.com/search?q=Five+Nights+at+Freddy%27s+Fetch+libro",
+      "cover": "https://static.wikia.nocookie.net/freddy-fazbears-pizza/images/4/41/FF2_NewCover2026.jpg/revision/latest/scale-to-width-down/700?cb=20260929170145",
+      "classic": "https://covers.openlibrary.org/b/id/9294595-L.jpg"
+    },
+    {
+      "name": "1:35 AM",
+      "app_id": 800000006,
+      "free": false,
+      "info": "Fazbear Frights, libro 3",
+      "store": "https://www.google.com/search?q=Five+Nights+at+Freddy%27s+1%3A35+AM+libro",
+      "cover": "https://static.wikia.nocookie.net/freddy-fazbears-pizza/images/d/d5/FF3_NewCover2026.jpg/revision/latest/scale-to-width-down/700?cb=20261204180257",
+      "classic": "https://static.wikia.nocookie.net/freddy-fazbears-pizza/images/c/c9/FazbearFrights3.png/revision/latest/scale-to-width-down/700?cb=20231211182732"
+    },
+    {
+      "name": "Step Closer",
+      "app_id": 800000007,
+      "free": false,
+      "info": "Fazbear Frights, libro 4",
+      "store": "https://www.google.com/search?q=Five+Nights+at+Freddy%27s+Step+Closer+libro",
+      "cover": "https://static.wikia.nocookie.net/freddy-fazbears-pizza/images/6/62/FazbearFrights-StepCloser.jpg/revision/latest/scale-to-width-down/700?cb=20231211182940"
+    },
+    {
+      "name": "Bunny Call",
+      "app_id": 800000008,
+      "free": false,
+      "info": "Fazbear Frights, libro 5",
+      "store": "https://www.google.com/search?q=Five+Nights+at+Freddy%27s+Bunny+Call+libro",
+      "cover": "https://static.wikia.nocookie.net/freddy-fazbears-pizza/images/a/a8/FF5_UpdatedCover.jpg/revision/latest/scale-to-width-down/700?cb=20261014035701"
+    },
+    {
+      "name": "Blackbird",
+      "app_id": 800000009,
+      "free": false,
+      "info": "Fazbear Frights, libro 6",
+      "store": "https://www.google.com/search?q=Five+Nights+at+Freddy%27s+Blackbird+libro",
+      "cover": "https://static.wikia.nocookie.net/freddy-fazbears-pizza/images/e/e0/FazbearFrights-Blackbird.jpg/revision/latest/scale-to-width-down/700?cb=20231211183555"
+    },
+    {
+      "name": "The Cliffs",
+      "app_id": 800000010,
+      "free": false,
+      "info": "Fazbear Frights, libro 7",
+      "store": "https://www.google.com/search?q=Five+Nights+at+Freddy%27s+The+Cliffs+libro",
+      "cover": "https://static.wikia.nocookie.net/freddy-fazbears-pizza/images/8/83/TheCliff.png/revision/latest/scale-to-width-down/700?cb=20231211183949"
+    },
+    {
+      "name": "Gumdrop Angel",
+      "app_id": 800000011,
+      "free": false,
+      "info": "Fazbear Frights, libro 8",
+      "store": "https://www.google.com/search?q=Five+Nights+at+Freddy%27s+Gumdrop+Angel+libro",
+      "cover": "https://static.wikia.nocookie.net/freddy-fazbears-pizza/images/c/c5/FF_GumdropAngel.jpeg/revision/latest/scale-to-width-down/700?cb=20231211184217"
+    },
+    {
+      "name": "The Puppet Carver",
+      "app_id": 800000012,
+      "free": false,
+      "info": "Fazbear Frights, libro 9",
+      "store": "https://www.google.com/search?q=Five+Nights+at+Freddy%27s+The+Puppet+Carver+libro",
+      "cover": "https://static.wikia.nocookie.net/freddy-fazbears-pizza/images/1/1b/The_Puppet_Carver_Cover.jpg/revision/latest/scale-to-width-down/700?cb=20231211184318"
+    },
+    {
+      "name": "Friendly Face",
+      "app_id": 800000013,
+      "free": false,
+      "info": "Fazbear Frights, libro 10",
+      "store": "https://www.google.com/search?q=Five+Nights+at+Freddy%27s+Friendly+Face+libro",
+      "cover": "https://static.wikia.nocookie.net/freddy-fazbears-pizza/images/d/d8/10FriendlyFace.jpg/revision/latest/scale-to-width-down/700?cb=20231211184555"
+    },
+    {
+      "name": "Prankster",
+      "app_id": 800000014,
+      "free": false,
+      "info": "Fazbear Frights, libro 11",
+      "store": "https://www.google.com/search?q=Five+Nights+at+Freddy%27s+Prankster+libro",
+      "cover": "https://static.wikia.nocookie.net/freddy-fazbears-pizza/images/0/0a/FF-Prankster.jpeg/revision/latest/scale-to-width-down/700?cb=20231211184800"
+    },
+    {
+      "name": "Felix the Shark",
+      "app_id": 800000015,
+      "free": false,
+      "info": "Fazbear Frights, libro 12",
+      "store": "https://www.google.com/search?q=Five+Nights+at+Freddy%27s+Felix+the+Shark+libro",
+      "cover": "https://static.wikia.nocookie.net/freddy-fazbears-pizza/images/f/fa/FF-FelixTheSharkUpdated.jpg/revision/latest?cb=20240419055346"
+    },
+    {
+      "name": "Fazbear Frights Gráfica 1",
+      "app_id": 800000111,
+      "free": false,
+      "info": "Colección de novelas gráficas, volumen 1",
+      "store": "https://www.google.com/search?q=Five+Nights+at+Freddy%27s+Fazbear+Frights+Graphic+Novel+Collection+Vol.+1",
+      "cover": "https://static.wikia.nocookie.net/freddy-fazbears-pizza/images/f/f1/FFGNCV1COVER2.png/revision/latest/scale-to-width-down/700?cb=20231211185235"
+    },
+    {
+      "name": "Fazbear Frights Gráfica 2",
+      "app_id": 800000112,
+      "free": false,
+      "info": "Colección de novelas gráficas, volumen 2",
+      "store": "https://www.google.com/search?q=Five+Nights+at+Freddy%27s+Fazbear+Frights+Graphic+Novel+Collection+Vol.+2",
+      "cover": "https://static.wikia.nocookie.net/freddy-fazbears-pizza/images/6/6f/FFGNV2UpdatedCover.png/revision/latest/scale-to-width-down/700?cb=20231211185455"
+    },
+    {
+      "name": "Fazbear Frights Gráfica 3",
+      "app_id": 800000113,
+      "free": false,
+      "info": "Colección de novelas gráficas, volumen 3",
+      "store": "https://www.google.com/search?q=Five+Nights+at+Freddy%27s+Fazbear+Frights+Graphic+Novel+Collection+Vol.+3",
+      "cover": "https://static.wikia.nocookie.net/freddy-fazbears-pizza/images/c/c4/FFGNV3Cover.jpg/revision/latest/scale-to-width-down/700?cb=20231211185639"
+    },
+    {
+      "name": "Fazbear Frights Gráfica 4",
+      "app_id": 800000114,
+      "free": false,
+      "info": "Colección de novelas gráficas, volumen 4",
+      "store": "https://www.google.com/search?q=Five+Nights+at+Freddy%27s+Fazbear+Frights+Graphic+Novel+Collection+Vol.+4",
+      "cover": "https://static.wikia.nocookie.net/freddy-fazbears-pizza/images/2/27/FazbearFrights-GraphicNovel4.png/revision/latest/scale-to-width-down/700?cb=20231211185856"
+    },
+    {
+      "name": "Fazbear Frights Gráfica 5",
+      "app_id": 800000115,
+      "free": false,
+      "info": "Colección de novelas gráficas, volumen 5",
+      "store": "https://www.google.com/search?q=Five+Nights+at+Freddy%27s+Fazbear+Frights+Graphic+Novel+Collection+Vol.+5",
+      "cover": "https://static.wikia.nocookie.net/freddy-fazbears-pizza/images/1/1b/FNaF_FFGNv5.jpg/revision/latest/scale-to-width-down/700?cb=20240519223311"
+    },
+    {
+      "name": "Lally's Game",
+      "app_id": 800000016,
+      "free": false,
+      "info": "Tales from the Pizzaplex, libro 1",
+      "store": "https://www.google.com/search?q=Five+Nights+at+Freddy%27s+Lally%27s+Game+libro",
+      "cover": "https://static.wikia.nocookie.net/freddy-fazbears-pizza/images/5/5f/TftP1_NewCoverFinal.jpg/revision/latest/scale-to-width-down/700?cb=20261106061831",
+      "classic": "https://static.wikia.nocookie.net/freddy-fazbears-pizza/images/8/86/TftP-Lally%27sGame.jpg/revision/latest/scale-to-width-down/700?cb=20231224021743"
+    },
+    {
+      "name": "HAPPS",
+      "app_id": 800000017,
+      "free": false,
+      "info": "Tales from the Pizzaplex, libro 2",
+      "store": "https://www.google.com/search?q=Five+Nights+at+Freddy%27s+HAPPS+libro",
+      "cover": "https://static.wikia.nocookie.net/freddy-fazbears-pizza/images/f/f5/TftP2_NewCoverFinal.jpg/revision/latest/scale-to-width-down/700?cb=20261108012956",
+      "classic": "https://static.wikia.nocookie.net/freddy-fazbears-pizza/images/9/9b/TFTP2HappsUPDATED.jpg/revision/latest/scale-to-width-down/700?cb=20231224021818"
+    },
+    {
+      "name": "Somniphobia",
+      "app_id": 800000018,
+      "free": false,
+      "info": "Tales from the Pizzaplex, libro 3",
+      "store": "https://www.google.com/search?q=Five+Nights+at+Freddy%27s+Somniphobia+libro",
+      "cover": "https://static.wikia.nocookie.net/freddy-fazbears-pizza/images/5/54/TftP3_NewCoverFinal.jpg/revision/latest/scale-to-width-down/700?cb=20261109031816",
+      "classic": "https://static.wikia.nocookie.net/freddy-fazbears-pizza/images/a/ad/TftP3_AudiobookCover.jpg/revision/latest/scale-to-width-down/700?cb=20261109031816"
+    },
+    {
+      "name": "Submechanophobia",
+      "app_id": 800000019,
+      "free": false,
+      "info": "Tales from the Pizzaplex, libro 4",
+      "store": "https://www.google.com/search?q=Five+Nights+at+Freddy%27s+Submechanophobia+libro",
+      "cover": "https://static.wikia.nocookie.net/freddy-fazbears-pizza/images/b/b0/TftP4_NewCoverFinal.jpg/revision/latest/scale-to-width-down/700?cb=20261116062208",
+      "classic": "https://static.wikia.nocookie.net/freddy-fazbears-pizza/images/f/f4/TftP4_AudiobookCover.jpg/revision/latest/scale-to-width-down/1100?cb=20261116062207"
+    },
+    {
+      "name": "The Bobbiedots Conclusion",
+      "app_id": 800000020,
+      "free": false,
+      "info": "Tales from the Pizzaplex, libro 5",
+      "store": "https://www.google.com/search?q=Five+Nights+at+Freddy%27s+The+Bobbiedots+Conclusion+libro",
+      "cover": "https://static.wikia.nocookie.net/freddy-fazbears-pizza/images/5/5c/TftP5_NewCoverAlt.jpg/revision/latest/scale-to-width-down/700?cb=20261120034556",
+      "classic": "https://static.wikia.nocookie.net/freddy-fazbears-pizza/images/2/2d/TheBobbiedotsConclusionCover.png/revision/latest/scale-to-width-down/700?cb=20231224022152"
+    },
+    {
+      "name": "Nexie",
+      "app_id": 800000021,
+      "free": false,
+      "info": "Tales from the Pizzaplex, libro 6",
+      "store": "https://www.google.com/search?q=Five+Nights+at+Freddy%27s+Nexie+libro",
+      "cover": "https://static.wikia.nocookie.net/freddy-fazbears-pizza/images/3/3c/TftP6_NewCoverFinal.jpg/revision/latest/scale-to-width-down/700?cb=20261120145638",
+      "classic": "https://static.wikia.nocookie.net/freddy-fazbears-pizza/images/9/94/TFTP6NexieCover.png/revision/latest/scale-to-width-down/700?cb=20231224022243"
+    },
+    {
+      "name": "Tiger Rock",
+      "app_id": 800000022,
+      "free": false,
+      "info": "Tales from the Pizzaplex, libro 7",
+      "store": "https://www.google.com/search?q=Five+Nights+at+Freddy%27s+Tiger+Rock+libro",
+      "cover": "https://static.wikia.nocookie.net/freddy-fazbears-pizza/images/8/80/TftP7_NewCoverFinal.jpg/revision/latest/scale-to-width-down/700?cb=20261120152236",
+      "classic": "https://static.wikia.nocookie.net/freddy-fazbears-pizza/images/b/b6/Old_tiger-rock_cover.jpg/revision/latest/scale-to-width-down/700?cb=20230319212530"
+    },
+    {
+      "name": "B7-2",
+      "app_id": 800000023,
+      "free": false,
+      "info": "Tales from the Pizzaplex, libro 8",
+      "store": "https://www.google.com/search?q=Five+Nights+at+Freddy%27s+B7-2+libro",
+      "cover": "https://static.wikia.nocookie.net/freddy-fazbears-pizza/images/6/64/TftP8_NewCoverFinal.jpg/revision/latest/scale-to-width-down/700?cb=20261120170513",
+      "classic": "https://static.wikia.nocookie.net/freddy-fazbears-pizza/images/9/9d/TFtP8Cover.jpg/revision/latest/scale-to-width-down/700?cb=20261120171730"
+    },
+    {
+      "name": "Pizzaplex Gráfica 1",
+      "app_id": 800000301,
+      "free": false,
+      "info": "Pizzaplex en novela gráfica, volumen 1",
+      "store": "https://www.google.com/search?q=Five+Nights+at+Freddy%27s%3A+Tales+from+the+Pizzaplex+Graphic+Novel+Collection+Vol.+1+libro",
+      "cover": "https://static.wikia.nocookie.net/freddy-fazbears-pizza/images/6/65/TFTP_GraphicNovel1_Cover2.jpg/revision/latest/scale-to-width-down/700?cb=20240821164526"
+    },
+    {
+      "name": "Pizzaplex Gráfica 2",
+      "app_id": 800000302,
+      "free": false,
+      "info": "Pizzaplex en novela gráfica, volumen 2",
+      "store": "https://www.google.com/search?q=Five+Nights+at+Freddy%27s%3A+Tales+from+the+Pizzaplex+Graphic+Novel+Collection+Vol.+2+libro",
+      "cover": "https://static.wikia.nocookie.net/freddy-fazbears-pizza/images/e/e3/TFTPGN2_Cover2.png/revision/latest/scale-to-width-down/700?cb=20251218184010"
+    },
+    {
+      "name": "Pizzaplex Gráfica 3",
+      "app_id": 800000303,
+      "free": false,
+      "info": "Pizzaplex en novela gráfica, volumen 3",
+      "store": "https://www.google.com/search?q=Five+Nights+at+Freddy%27s%3A+Tales+from+the+Pizzaplex+Graphic+Novel+Collection+Vol.+3+libro",
+      "cover": "https://static.wikia.nocookie.net/freddy-fazbears-pizza/images/f/f3/TftPGN2_UpdatedCover.jpg/revision/latest/scale-to-width-down/700?cb=20260208194836"
+    },
+    {
+      "name": "Pizzaplex Gráfica 4",
+      "app_id": 800000304,
+      "free": false,
+      "info": "Pizzaplex en novela gráfica, volumen 4",
+      "store": "https://www.google.com/search?q=Five+Nights+at+Freddy%27s%3A+Tales+from+the+Pizzaplex+Graphic+Novel+Collection+Vol.+4+libro",
+      "cover": "https://static.wikia.nocookie.net/freddy-fazbears-pizza/images/1/18/TftPGN4_Cover-Update.jpg/revision/latest/scale-to-width-down/700?cb=20260716130544"
+    },
+    {
+      "name": "VIP",
+      "app_id": 800000305,
+      "free": false,
+      "info": "Novela interactiva 0: tú eliges",
+      "store": "https://www.google.com/search?q=Five+Nights+at+Freddy%27s+Interactive+Novel+0%3A+VIP+libro",
+      "cover": "https://static.wikia.nocookie.net/freddy-fazbears-pizza/images/4/40/VIP_cover.jpg/revision/latest/scale-to-width-down/700?cb=20240719190352"
+    },
+    {
+      "name": "The Week Before",
+      "app_id": 800000306,
+      "free": false,
+      "info": "Novela interactiva 1: tú eliges",
+      "store": "https://www.google.com/search?q=Five+Nights+at+Freddy%27s+Interactive+Novel+1%3A+The+Week+Before+libro",
+      "cover": "https://static.wikia.nocookie.net/freddy-fazbears-pizza/images/c/cc/FNaF-TheWeekBeforeNewCover.jpg/revision/latest/scale-to-width-down/700?cb=20240504053611"
+    },
+    {
+      "name": "Return to the Pit",
+      "app_id": 800000307,
+      "free": false,
+      "info": "Novela interactiva 2: tú eliges",
+      "store": "https://www.google.com/search?q=Five+Nights+at+Freddy%27s+Interactive+Novel+2%3A+Return+to+the+Pit+libro",
+      "cover": "https://static.wikia.nocookie.net/freddy-fazbears-pizza/images/0/0c/RTTPNewCover.jpg/revision/latest/scale-to-width-down/700?cb=20250428194448"
+    },
+    {
+      "name": "Escape the Pizzaplex",
+      "app_id": 800000308,
+      "free": false,
+      "info": "Novela interactiva 3: tú eliges",
+      "store": "https://www.google.com/search?q=Five+Nights+at+Freddy%27s+Interactive+Novel+3%3A+Escape+the+Pizzaplex+libro",
+      "cover": "https://static.wikia.nocookie.net/freddy-fazbears-pizza/images/2/23/FNaF_EscapethePizzaplex_Cover2.jpg/revision/latest/scale-to-width-down/700?cb=20250406223748"
+    },
+    {
+      "name": "Forgotten Horrors",
+      "app_id": 800000309,
+      "free": false,
+      "info": "Aún no sale: previsto para junio de 2027",
+      "store": "https://www.google.com/search?q=Five+Nights+at+Freddy%27s%3A+Forgotten+Horrors+1+libro"
+    },
+    {
+      "name": "The Freddy Files",
+      "app_id": 800000024,
+      "free": false,
+      "info": "Guía oficial · 2017",
+      "store": "https://www.google.com/search?q=Five+Nights+at+Freddy%27s+The+Freddy+Files+libro",
+      "cover": "https://static.wikia.nocookie.net/freddy-fazbears-pizza/images/6/61/TFFPaperback.jpg/revision/latest/scale-to-width-down/700?cb=20170802190553"
+    },
+    {
+      "name": "Survival Logbook",
+      "app_id": 800000201,
+      "free": false,
+      "info": "Libro extra: el diario del guardia, con secretos",
+      "store": "https://www.google.com/search?q=Five+Nights+at+Freddy%27s%3A+Survival+Logbook+libro",
+      "cover": "https://static.wikia.nocookie.net/freddy-fazbears-pizza/images/4/42/FNaF_Survival_Logbook_Cover.jpg/revision/latest/scale-to-width-down/700?cb=20180810153358"
+    },
+    {
+      "name": "The Freddy Files: Updated",
+      "app_id": 800000202,
+      "free": false,
+      "info": "Libro extra: guía oficial actualizada",
+      "store": "https://www.google.com/search?q=Five+Nights+at+Freddy%27s%3A+The+Freddy+Files+Updated+Edition+libro",
+      "cover": "https://static.wikia.nocookie.net/freddy-fazbears-pizza/images/3/31/TFF-UpdatedEdition.jpg/revision/latest/scale-to-width-down/700?cb=20231224022617"
+    },
+    {
+      "name": "Security Breach Files",
+      "app_id": 800000203,
+      "free": false,
+      "info": "Libro extra: guía de Security Breach",
+      "store": "https://www.google.com/search?q=Five+Nights+at+Freddy%27s%3A+Security+Breach+Files+libro",
+      "cover": "https://static.wikia.nocookie.net/freddy-fazbears-pizza/images/c/c5/Security_Breach_files_cover.jpeg/revision/latest/scale-to-width-down/700?cb=20231224021529"
+    },
+    {
+      "name": "Character Encyclopedia",
+      "app_id": 800000204,
+      "free": false,
+      "info": "Libro extra: fichas de los personajes",
+      "store": "https://www.google.com/search?q=Five+Nights+at+Freddy%27s+Official+Character+Encyclopedia+libro",
+      "cover": "https://static.wikia.nocookie.net/freddy-fazbears-pizza/images/f/f5/FNAF_character_encyclopedia_cover.jpeg/revision/latest/scale-to-width-down/700?cb=20231224015543"
+    },
+    {
+      "name": "The Ultimate Guide",
+      "app_id": 800000205,
+      "free": false,
+      "info": "Libro extra: guía de los juegos",
+      "store": "https://www.google.com/search?q=Five+Nights+at+Freddy%27s%3A+The+Ultimate+Guide+libro",
+      "cover": "https://static.wikia.nocookie.net/freddy-fazbears-pizza/images/2/25/FNaFTheUltimateGuideCover.jpg/revision/latest/scale-to-width-down/700?cb=20231224021426"
+    },
+    {
+      "name": "The Ultimate Guide 2.0",
+      "app_id": 800000310,
+      "free": false,
+      "info": "Libro extra: guía renovada · 2025",
+      "store": "https://www.google.com/search?q=Five+Nights+at+Freddy%27s+Ultimate+Guide+Version+2.0+libro",
+      "cover": "https://static.wikia.nocookie.net/freddy-fazbears-pizza/images/4/4b/UltimateGuide2_Cover2.jpg/revision/latest/scale-to-width-down/700?cb=20250702155502"
+    },
+    {
+      "name": "Character Encyclopedia: Updated",
+      "app_id": 800000311,
+      "free": false,
+      "info": "Libro extra: fichas, edición ampliada",
+      "store": "https://www.google.com/search?q=Five+Nights+at+Freddy%27s+Character+Encyclopedia%3A+Updated+and+Expanded+Edition+libro",
+      "cover": "https://static.wikia.nocookie.net/freddy-fazbears-pizza/images/f/fc/Character_Encyclopedia-_Updated_Edition_Cover.jpg/revision/latest/scale-to-width-down/700?cb=20260331202121"
+    },
+    {
+      "name": "Security Breach Files: Updated",
+      "app_id": 800000312,
+      "free": false,
+      "info": "Libro extra: guía de Security Breach actualizada",
+      "store": "https://www.google.com/search?q=Five+Nights+at+Freddy%27s%3A+Security+Breach+Files+Updated+Edition+libro",
+      "cover": "https://static.wikia.nocookie.net/freddy-fazbears-pizza/images/6/6a/SecurityBreach_UpdatedEdition_Cover2.jpg/revision/latest/scale-to-width-down/700?cb=20231224021649"
+    },
+    {
+      "name": "Secret Artifacts",
+      "app_id": 800000313,
+      "free": false,
+      "info": "Libro extra: archivos de Fazbear Entertainment",
+      "store": "https://www.google.com/search?q=Five+Nights+at+Freddy%27s+Secret+Artifacts%3A+Confidential+Evidence+from+the+Archives+of+Fazbear+Entertainment%2C+Inc.+libro",
+      "cover": "https://static.wikia.nocookie.net/freddy-fazbears-pizza/images/6/6c/SecretArtifacts_PlaceholderCover.jpg/revision/latest?cb=20250117182844"
+    },
+    {
+      "name": "The Official Movie Novel",
+      "app_id": 800000314,
+      "free": false,
+      "info": "La película en novela",
+      "store": "https://www.google.com/search?q=Five+Nights+at+Freddy%27s%3A+The+Official+Movie+Novel+libro",
+      "cover": "https://static.wikia.nocookie.net/freddy-fazbears-pizza/images/5/5e/FNaFMovie_Novel_cover2.webp/revision/latest/scale-to-width-down/700?cb=20231224020758"
+    },
+    {
+      "name": "The Official Movie Novel 2",
+      "app_id": 800000315,
+      "free": false,
+      "info": "La segunda película en novela",
+      "store": "https://www.google.com/search?q=Five+Nights+at+Freddy%27s%3A+The+Official+Movie+Novel+2+libro",
+      "cover": "https://static.wikia.nocookie.net/freddy-fazbears-pizza/images/6/68/FNAF2NovelUpdatedCover.jpg/revision/latest/scale-to-width-down/700?cb=20260123155026"
+    },
+    {
+      "name": "The Art and Making of the Movies",
+      "app_id": 800000316,
+      "free": false,
+      "info": "Cómo se hicieron las películas",
+      "store": "https://www.google.com/search?q=Five+Nights+at+Freddy%27s%3A+The+Art+and+Making+of+the+Movies+libro",
+      "cover": "https://static.wikia.nocookie.net/freddy-fazbears-pizza/images/1/1f/ArtandMakingMovies_Cover.jpg/revision/latest/scale-to-width-down/700?cb=20260405113625"
+    },
+    {
+      "name": "Cookbook",
+      "app_id": 800000317,
+      "free": false,
+      "info": "Recetas de FNaF",
+      "store": "https://www.google.com/search?q=The+Official+Five+Nights+at+Freddy%27s+Cookbook+libro",
+      "cover": "https://static.wikia.nocookie.net/freddy-fazbears-pizza/images/8/8b/CookbookCover.png/revision/latest/scale-to-width-down/700?cb=20231224020219"
+    },
+    {
+      "name": "Dessert Book",
+      "app_id": 800000318,
+      "free": false,
+      "info": "Recetas de postres",
+      "store": "https://www.google.com/search?q=The+Official+Five+Nights+at+Freddy%27s+Dessert+Book+libro",
+      "cover": "https://static.wikia.nocookie.net/freddy-fazbears-pizza/images/b/b2/FNaFDessert_Cover2.jpg/revision/latest/scale-to-width-down/700?cb=20261120172925"
+    }
+  ]
+}
